@@ -14,8 +14,9 @@ export default function PinGate({ children }: { children: React.ReactNode }) {
   const [checking, setChecking] = useState(true)
 
   useEffect(() => {
-    // Check if already unlocked this session
-    if (sessionStorage.getItem(STORAGE_KEY) === '1') setUnlocked(true)
+    // Check sessionStorage (tab) or localStorage (browser)
+    const ok = sessionStorage.getItem(STORAGE_KEY) === '1' || localStorage.getItem(STORAGE_KEY) === '1'
+    if (ok) setUnlocked(true)
     setChecking(false)
   }, [])
 
@@ -23,6 +24,7 @@ export default function PinGate({ children }: { children: React.ReactNode }) {
     e.preventDefault()
     if (pin === CORRECT_PIN) {
       sessionStorage.setItem(STORAGE_KEY, '1')
+      localStorage.setItem(STORAGE_KEY, '1')
       setUnlocked(true)
     } else {
       setError('Incorrect PIN. Try again.')
