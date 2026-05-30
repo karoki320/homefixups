@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useCallback } from 'react'
+import { Suspense, useState, useEffect, useCallback } from 'react'
 import { useSearchParams } from 'next/navigation'
 import { FiFilter, FiX, FiChevronDown, FiSearch } from 'react-icons/fi'
 import { createClient } from '@/lib/supabase/client'
@@ -21,7 +21,7 @@ const S = {
   label:  'block text-xs font-semibold uppercase tracking-wider mb-2',
 }
 
-export default function ShopPage() {
+function ShopContent() {
   const params = useSearchParams()
   const [products, setProducts]     = useState<Product[]>([])
   const [categories, setCategories] = useState<Category[]>([])
@@ -268,5 +268,13 @@ export default function ShopPage() {
         </div>
       )}
     </div>
+  )
+}
+
+export default function ShopPage() {
+  return (
+    <Suspense fallback={<div className="bg-obsidian min-h-screen flex items-center justify-center"><div className="w-8 h-8 border-2 border-green border-t-transparent rounded-full animate-spin" /></div>}>
+      <ShopContent />
+    </Suspense>
   )
 }
