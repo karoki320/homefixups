@@ -12,6 +12,7 @@ import type { Profile } from '@/types'
 const NAV = [
   { label: 'Home',    href: '/' },
   { label: 'Shop',    href: '/shop' },
+  { label: 'About',   href: '/about' },
   { label: 'Blog',    href: '/blog' },
   { label: 'Contact', href: '/contact' },
 ]

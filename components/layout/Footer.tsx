@@ -11,7 +11,7 @@ const links = {
     { label: 'Kitchen Sinks',        href: '/shop?category=kitchen' },
     { label: 'Shower Systems',       href: '/shop?category=shower' },
     { label: 'Taps & Mixers',        href: '/shop?category=taps' },
-    { label: 'Toilets & Bidets',     href: '/shop?category=toilets' },
+    { label: 'All Products',         href: '/shop' },
   ],
   'Company': [
     { label: 'About Us',   href: '/about' },
@@ -20,9 +20,10 @@ const links = {
   ],
   'Support': [
     { label: 'My Account', href: '/account' },
-    { label: 'Track Order',href: '/account' },
     { label: 'Returns',    href: '/returns' },
     { label: 'FAQ',        href: '/faq' },
+    { label: 'Privacy Policy', href: '/privacy' },
+    { label: 'Terms',      href: '/terms' },
   ],
 }
 
@@ -112,8 +113,9 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-luxury">
           <p>© {new Date().getFullYear()} Homefixups Hardware. All rights reserved.</p>
           <div className="flex items-center gap-4">
-            <Link href="/privacy" className="hover:text-green transition-colors">Privacy Policy</Link>
-            <Link href="/terms"   className="hover:text-green transition-colors">Terms of Service</Link>
+            <Link href="/privacy" className="hover:text-green transition-colors">Privacy</Link>
+            <Link href="/terms"   className="hover:text-green transition-colors">Terms</Link>
+            <Link href="/faq"     className="hover:text-green transition-colors">FAQ</Link>
           </div>
           <div className="flex items-center gap-2">
             {['M-Pesa', 'Visa', 'Mastercard'].map(m => (
