@@ -183,7 +183,7 @@ export default function AdminProductsPage() {
           product={editing}
           categories={categories}
           onClose={() => { setModalOpen(false); setEditing(null) }}
-          onSave={() => { setModalOpen(false); setEditing(null); fetchAll() }}
+          onSaved={() => { setModalOpen(false); setEditing(null); fetchAll() }}
         />
       )}
     </div>
