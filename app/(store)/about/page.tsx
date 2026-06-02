@@ -17,7 +17,7 @@ export default function AboutPage() {
             Nairobi's Home for Premium Hardware
           </h1>
           <p className="text-gray-luxury mt-6 text-base md:text-lg leading-relaxed max-w-xl">
-            Homefixups Hardware is Nairobi's trusted destination for premium bathroom accessories, shower systems, kitchen fixtures, and home hardware — bringing quality products and expert advice to every Kenyan home.
+            Experience a lifestyle upgrade with HomeFixUps Hardware! Embark on a journey of innovation with our premium products and accessories.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link href="/shop" className="btn-primary">Shop Now <FiArrowRight className="w-4 h-4" /></Link>
@@ -51,18 +51,19 @@ export default function AboutPage() {
         <div className="grid md:grid-cols-2 gap-10 items-center">
           <div>
             <p className="text-green text-xs font-semibold tracking-[0.3em] uppercase mb-3">Who We Are</p>
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-5">Quality Hardware, Expert Advice</h2>
+            <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-5">Home of Quality.</h2>
             <div className="space-y-4 text-gray-luxury leading-relaxed text-sm md:text-base">
               <p>
-                Located at Familia Business Center in the heart of Nairobi, Homefixups Hardware has been serving homeowners, contractors, and interior designers with premium bathroom and kitchen hardware.
+                Ignite your excitement. Opt for convenient and trustworthy shopping at your fingertips.
               </p>
               <p>
-                We stock a carefully curated range of products — from chrome shower systems and designer taps to toilet suites and kitchen sinks — all sourced from certified manufacturers to ensure lasting quality.
+                At HomeFixUps Hardware we go beyond selling products — we craft an extraordinary experience from the ordinary!
               </p>
               <p>
-                Whether you're renovating your bathroom, fitting a new kitchen, or looking for that finishing touch, our knowledgeable team is ready to guide you to the perfect solution.
+                Offering you a secure shopping experience with nationwide delivery services.
               </p>
             </div>
+            <p className="mt-6 text-green font-semibold text-sm tracking-wide">HomeFixUps Hardware — Home of Quality.</p>
           </div>
           <div className="rounded-2xl overflow-hidden aspect-square relative" style={{ background: '#1a1a1a' }}>
             <Image src="/images/slide1.png" alt="Homefixups Showroom" fill className="object-cover" />
