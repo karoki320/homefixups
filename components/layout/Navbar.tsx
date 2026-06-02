@@ -78,7 +78,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
           <div className="flex items-center gap-6 text-gray-luxury">
             <span className="flex items-center gap-1.5">
-              <FiPhone className="w-3 h-3 text-green" /> 0707 156 062 / 0713 112 407
+              <FiPhone className="w-3 h-3 text-green" /> 0707 156 062 / 0726 395 577
             </span>
             <span className="text-obsidian-border">|</span>
             <span className="text-gray-luxury">Familia Business Center, Nairobi</span>

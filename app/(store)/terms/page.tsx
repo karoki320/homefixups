@@ -55,7 +55,7 @@ export default function TermsPage() {
             <p>For questions about these Terms, contact us at:<br />
             <strong className="text-white">Homefixups Hardware</strong><br />
             Familia Business Center, Nairobi<br />
-            Email: info@homefixups.co.ke<br />
+            Email: Homefixupshardware@gmail.com<br />
             Phone: 0707 156 062</p>
           </section>
 

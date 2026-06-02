@@ -22,7 +22,7 @@ const faqs = [
       },
       {
         q: 'Can I cancel my order?',
-        a: 'You can cancel your order before it is dispatched. Contact us immediately on 0707 156 062 or 0713 112 407. Once dispatched, cancellation is not possible but you may return the item within 7 days.',
+        a: 'You can cancel your order before it is dispatched. Contact us immediately on 0707 156 062 or 0726 395 577. Once dispatched, cancellation is not possible but you may return the item within 7 days.',
       },
     ],
   },
@@ -136,7 +136,7 @@ export default function FAQPage() {
             <a href="tel:0707156062" className="btn-primary">
               <FiPhone className="w-4 h-4" /> Call 0707 156 062
             </a>
-            <a href="mailto:info@homefixups.co.ke" className="btn-outline">
+            <a href="mailto:Homefixupshardware@gmail.com" className="btn-outline">
               <FiMail className="w-4 h-4" /> Email Us
             </a>
           </div>

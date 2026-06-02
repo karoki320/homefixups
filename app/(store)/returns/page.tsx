@@ -39,7 +39,7 @@ export default function ReturnsPage() {
           <h2 className="font-display text-xl font-bold text-white mb-6">How to Return an Item</h2>
           <div className="space-y-5">
             {[
-              { step: 1, title: 'Contact us within 7 days', desc: 'Call 0707 156 062 or email info@homefixups.co.ke within 7 days of receiving your order. Quote your order number.' },
+              { step: 1, title: 'Contact us within 7 days', desc: 'Call 0707 156 062 or email Homefixupshardware@gmail.com within 7 days of receiving your order. Quote your order number.' },
               { step: 2, title: 'Get a return authorisation', desc: 'Our team will confirm whether your item qualifies for a return and give you instructions on where to send it.' },
               { step: 3, title: 'Pack the item securely', desc: 'Repack the item in its original packaging with all accessories, manuals, and tags included.' },
               { step: 4, title: 'Drop off or arrange collection', desc: 'Bring the item to our showroom at Familia Business Center, or we can arrange collection in Nairobi (collection fee may apply).' },
@@ -101,7 +101,7 @@ export default function ReturnsPage() {
             <a href="tel:0707156062" className="btn-primary">
               <FiPhone className="w-4 h-4" /> 0707 156 062
             </a>
-            <a href="mailto:info@homefixups.co.ke" className="btn-outline">
+            <a href="mailto:Homefixupshardware@gmail.com" className="btn-outline">
               <FiMail className="w-4 h-4" /> Email Us
             </a>
           </div>

@@ -44,7 +44,7 @@ export default function PrivacyPage() {
 
           <section>
             <h2 className="font-display text-xl font-bold text-white mb-3">6. Your Rights</h2>
-            <p>You have the right to access, correct, or delete your personal data. To make a request, contact us at info@homefixups.co.ke or call 0707 156 062. We will respond within 14 business days.</p>
+            <p>You have the right to access, correct, or delete your personal data. To make a request, contact us at Homefixupshardware@gmail.com or call 0707 156 062. We will respond within 14 business days.</p>
           </section>
 
           <section>
@@ -57,7 +57,7 @@ export default function PrivacyPage() {
             <p>If you have questions about this Privacy Policy, contact us at:<br />
             <strong className="text-white">Homefixups Hardware</strong><br />
             Familia Business Center, Nairobi<br />
-            Email: info@homefixups.co.ke<br />
+            Email: Homefixupshardware@gmail.com<br />
             Phone: 0707 156 062</p>
           </section>
 

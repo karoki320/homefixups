@@ -114,11 +114,11 @@ export default function AboutPage() {
               </div>
               <div className="flex items-center gap-3">
                 <FiPhone className="w-4 h-4 text-green flex-shrink-0" />
-                <span>0707 156 062 / 0713 112 407</span>
+                <span>0707 156 062 / 0726 395 577</span>
               </div>
               <div className="flex items-center gap-3">
                 <FiMail className="w-4 h-4 text-green flex-shrink-0" />
-                <span>info@homefixups.co.ke</span>
+                <span>Homefixupshardware@gmail.com</span>
               </div>
             </div>
             <Link href="/contact" className="btn-primary mt-6 inline-flex">

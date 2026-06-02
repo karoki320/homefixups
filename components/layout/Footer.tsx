@@ -71,11 +71,11 @@ export default function Footer() {
             </div>
             <div className="flex items-center gap-2.5">
               <FiPhone className="w-4 h-4 text-green" />
-              <span>0707 156 062 / 0713 112 407</span>
+              <span>0707 156 062 / 0726 395 577</span>
             </div>
             <div className="flex items-center gap-2.5">
               <FiMail className="w-4 h-4 text-green" />
-              <span>info@homefixups.co.ke</span>
+              <span>Homefixupshardware@gmail.com</span>
             </div>
           </div>
           <div className="flex items-center gap-3 mt-6">

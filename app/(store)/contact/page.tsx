@@ -16,12 +16,12 @@ const INFO = [
   {
     icon: FiPhone,
     title: 'Phone / WhatsApp',
-    lines: ['0707 156 062', '0713 112 407'],
+    lines: ['0707 156 062', '0726 395 577'],
   },
   {
     icon: FiMail,
     title: 'Email',
-    lines: ['info@homefixups.co.ke'],
+    lines: ['Homefixupshardware@gmail.com'],
   },
   {
     icon: FiClock,

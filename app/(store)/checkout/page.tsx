@@ -305,7 +305,7 @@ export default function CheckoutPage() {
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-white">Prefer to order by phone?</p>
-                    <p className="text-xs text-gray-luxury">Call us: <strong className="text-white">0707 156 062 / 0713 112 407</strong> and we'll take your order directly.</p>
+                    <p className="text-xs text-gray-luxury">Call us: <strong className="text-white">0707 156 062 / 0726 395 577</strong> and we'll take your order directly.</p>
                   </div>
                 </div>
               </div>

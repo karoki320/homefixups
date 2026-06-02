@@ -113,8 +113,8 @@ export default function AdminSettingsPage() {
               ['Store Name', 'Homefixups Hardware'],
               ['Location', 'Nairobi, Kenya'],
               ['Currency', 'KES (Kenyan Shilling)'],
-              ['Phone', '0707 156 062 / 0713 112 407'],
-              ['Email', 'info@homefixups.co.ke'],
+              ['Phone', '0707 156 062 / 0726 395 577'],
+              ['Email', 'Homefixupshardware@gmail.com'],
               ['Address', 'Familia Business Center, Mfangano-Luthuli Lane'],
             ].map(([label, value]) => (
               <div key={label} className="p-4 bg-white/5 rounded-xl">
